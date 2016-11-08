@@ -8,5 +8,7 @@ Modifiers attached to a perk behave differently based on the type of the perk. F
 
 Examples:
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/perks/Backstab.xml
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/perks/ExplodingShot.xml
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/perks/Health.xml
