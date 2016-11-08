@@ -28,7 +28,7 @@ For the Projectile phase, one or more emitters prefixed with “Projectile” ca
 
 Once the projectile hits the target, the last phase, Explosion, starts. Again, the PE can have one or more emitters defined for this phase, prefixed with “Explosion”. These will automatically have their delays set to the total duration of the Creation and Projectile phases and in addition, will be automatically scaled using the chosen scaling method to match the target area. Explosion emitters should be defined as if they were affecting approximately a 1 tile area.
 
-#Scaling methods
+##Scaling methods
 
 Fabulae can currently scale Explosion emitters using two different methods:
 
