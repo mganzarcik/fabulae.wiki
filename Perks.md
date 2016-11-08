@@ -7,6 +7,7 @@ If the perk is an attack, the user will have to perform a standard attack roll t
 Modifiers attached to a perk behave differently based on the type of the perk. For passive perks, a modifier is just added to the character and is always active. Since perks cannot be “unlearned”, the modifier becomes permanent for the character. For active perks, the modifiers are added to the character before the target is chosen and are removed once the attack has been performed. This means the modifiers are only in effect during target selection and attack execution.
 
 Examples:
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/perks/Backstab.xml
 
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/perks/ExplodingShot.xml
