@@ -30,6 +30,8 @@ All the weather related logic is managed by a Weather Manager. Weather Manager i
 
 Every time the Weather Manager gets called, it updates the weather effect currently in progress (if any), ending it if it ran out of its duration, checks the current game date, gathers the currently active Weather Profiles and Weather Profile Modifiers and then decides if any action needs to be taken to change the current weather based on the logic below.
 
+![](https://github.com/mganzarcik/fabulae-documentation/blob/master/weather_diagram.png)
+
 ##Detailed steps description
 
 ###Determine current temperature
