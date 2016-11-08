@@ -23,11 +23,6 @@ Greeting and NPCTalks also can have an image associated - if they do, it will be
 
 These components together form a pretty flexible system, that can be used to define many different interactions in the game world. The dialogues do not have to always take place between two characters - they can also describe an event or interaction where the player has to make a decision without engaging in an actual dialogue with another character.
 
-#Dialogue editor
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/dialogueExample.png" width="480">
-
-Fabulae comes with a basic dialogue editor to ease the process of creating dialogues. You can access the online version here: https://mganzarcik.github.io/fabulae/dialogue-editor/editor.htm
-
 #Special elements
 Texts in dialogues can use several special tags to display specific information:
 
@@ -41,7 +36,12 @@ Texts in dialogues can use several special tags to display specific information:
 * `<npcObjectPronoun>` - displays the object pronoun for the non-player character (him/ her / it)
 * `<characterName(ID)>` - displays the name of the GameObject with the supplied ID. The GO be known to the game, i.e. it must have been loaded before and tracked by the GameState
 
-Examples:
+#Dialogue editor
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/dialogueExample.png" width="480">
+
+Fabulae comes with a basic dialogue editor to ease the process of creating dialogues. You can access the online version here: https://mganzarcik.github.io/fabulae/dialogue-editor/editor.htm
+
+Dialogue examples:
 
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/dialogues/Borsuk.xml
 
