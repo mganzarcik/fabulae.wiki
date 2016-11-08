@@ -1,10 +1,9 @@
-# Weather System
 
 Weather depends on date and location – a cold location in summer will probably have lower temperatures than a warm location in summer.
 
 Weather is computed but is not rendered while indoors.
 
-## Weather Profiles
+# Weather Profiles
 
 The engine uses a concept of Weather Profiles and Weather Profile Modifiers. A Weather Profile defines the minimum and maximum temperatures, minimum and maximum duration, chances of different types of precipitation (small, medium and high precipitation, which for rain would imply something like a drizzle, rain and a storm) and the specific particle effects to be used for these precipitation types. 
 
@@ -25,15 +24,15 @@ Example Weather Profile Modifier:
 * https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/weather/Arid.xml
 Arid.xml
 
-##Weather Management
+#Weather Management
 
 All the weather related logic is managed by a Weather Manager. Weather Manager is invoked regularly, but the time between invocations is a little randomized to make the weather appear more chaotic. The configuration defines the minimum and maximum number of seconds between two calls of the Weather Manager. Each time it is called, it will randomly pick a number from this interval to determine when it will be called again.
 
 Every time the Weather Manager gets called, it updates the weather effect currently in progress (if any), ending it if it ran out of its duration, checks the current game date, gathers the currently active Weather Profiles and Weather Profile Modifiers and then decides if any action needs to be taken to change the current weather based on the logic below.
 
-###Detailed steps description
+##Detailed steps description
 
-####Determine current temperature
+###Determine current temperature
 
 The temperature is determined in the following way:
 
@@ -43,7 +42,7 @@ The temperature is determined in the following way:
     1. If it is, randomly determine whether to modify the temperature or keep it as it is. If change is required, generated a random number between the minimum and maximum. If the number falls below the current temperature, decrease the temperature by one, otherwise increase it by one. If the new temperature is less or more than the profile defined minimum and maximum, cap it before setting it. Overall, this logic will make the temperature near the average temperature over long periods of time.
     1. If it is not, determine whether we need to lower it or increase it in order to get within the limits and then do so.
 
-####Should precipitation occur?
+###Should precipitation occur?
 
 In order to determine whether any precipitation should occur during the current hour, the system does a simple check.
 
