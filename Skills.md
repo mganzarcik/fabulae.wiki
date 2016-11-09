@@ -165,7 +165,13 @@ Magic skills do not have any hard coded effects. They can be referred to in the 
 ##Persuasion
 Chance to succeed: `(16 * SL) + faction disposition modifier`
 
-Also affects item prices when buying / selling from merchants. Items are sold at `base sell multiplier + 5% * PC SL -  5%* Merchant SL` of their price and bought at `base buy multiplier - 5% PC SL + 5% * Merchant SL` of their price. The base multipliers themselves are [defined by the relationship](https://github.com/mganzarcik/fabulae/wiki/Factions#faction-disposition) of the merchant's faction to the player's faction.
+Also affects item prices when buying / selling from merchants. 
+
+Items are sold at `base sell multiplier + 5% * PC SL -  5%* Merchant SL` of their price 
+
+Items are bought at `base buy multiplier - 5% PC SL + 5% * Merchant SL` of their price. 
+
+The base multipliers themselves are [defined by the relationship](https://github.com/mganzarcik/fabulae/wiki/Factions#faction-disposition) of the merchant's faction to the player's faction.
 
 ##Traps
 Can detect traps of level `SL + 1`. Can disarm traps of the `SL` level.
