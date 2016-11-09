@@ -1,6 +1,6 @@
 Characters advance through levels by gaining experience, either through combat, by completing quests or by skill use. There are no character classes and characters advance at a rate defined by their race’s experience gain multiplier. Experience gained via combat is based on the group’s level relative to the level of the enemy.
 
-Each level gained, the main stats (HP, MP, SP) of the character increase randomly based on his race. Every level, the character gains two skill points (configurable) he can allocate to skills, but can never go over base rank 5 (configurable, modifiers not included) in any skill. Every skill can only be increased once per level (configurable).
+Each level gained, the main stats (HP, MP, SP) of the character increase randomly based on his race. Every level, the character gains two [skill](https://github.com/mganzarcik/fabulae/wiki/Skills) points (configurable) he can allocate to skills, but can never go over base rank 5 (configurable, modifiers not included) in any skill. Every skill can only be increased once per level (configurable).
 
 Every 2 levels (configurable), the character can also choose from a pool of [perks](https://github.com/mganzarcik/fabulae/wiki/Perks), based on the perk requirements. 
 
@@ -29,15 +29,15 @@ Each quest has a constant amount of experience assigned. This is not relative t
 
 ##Experience gained via skill use
 
-Following skills earn experience. Only the user of the skill gains the experience points. The numbers below must always be multiplied by the user’s experience gain multiplier before being awarded.
+Following [skills](https://github.com/mganzarcik/fabulae/wiki/Skills) earn experience. Only the user of the skill gains the experience points. The numbers below must always be multiplied by the user’s experience gain multiplier before being awarded.
 
-* Lock picking: lock level * 5
-* Traps (find): trap level * 2
-* Traps (disarm): trap level * 3
-* Hunting (success  only): chance to catch / 10
-* Scouting (on successfully finding water, or avoiding random encounter): chance to find / 10
-* Persuasion (success only): chance to succeed / 5
-* Climbing and swimming (success only): chance to succeed / 10
+* [Lock picking](https://github.com/mganzarcik/fabulae/wiki/Skills#lock-picking): lock level * 5
+* [Traps](https://github.com/mganzarcik/fabulae/wiki/Skills#traps) (find): trap level * 2
+* [Traps](https://github.com/mganzarcik/fabulae/wiki/Skills#traps) (disarm): trap level * 3
+* [Hunting](https://github.com/mganzarcik/fabulae/wiki/Skills#hunting) (success only): chance to catch / 10
+* [Scouting](https://github.com/mganzarcik/fabulae/wiki/Skills#scouting) (on successfully finding water, or avoiding random encounter): chance to find / 10
+* [Persuasion](https://github.com/mganzarcik/fabulae/wiki/Skills#persuasion) (success only): chance to succeed / 5
+* [Climbing](https://github.com/mganzarcik/fabulae/wiki/Skills#climbing) and [swimming](https://github.com/mganzarcik/fabulae/wiki/Skills#swimming) (success only): chance to succeed / 10
 
 ##Experience table
 
