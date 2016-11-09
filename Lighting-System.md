@@ -22,7 +22,7 @@ These are, in short, moving lights. There will only be a minimum of these in the
 
 #View cone lights
 
-These lights become activated when the Stealth mode is turned on. These lights do not represent actual light conceptually; instead they show the player what is visible to individual NPCs.
+These lights become activated when the [Stealth mode](https://github.com/mganzarcik/fabulae/wiki/Stealth-System) is turned on. These lights do not represent actual light conceptually; instead they show the player what is visible to individual NPCs.
 
 These lights cast shadows and are moving. The shadows cast do not take into account the 3D nature of the world. Instead, the geometry is baked into the map in a simple way – everything that should obstruct the FOV is created as a polygon in the map without considering the height of the object. So for example for a wall, the light obstructing polygon would correspond to the base of the wall – the view cone light would keep the wall in the shadow when looking from below:
 
