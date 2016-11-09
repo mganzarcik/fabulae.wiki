@@ -36,7 +36,7 @@ For the purposes of crime, only spells that deal damage are considered as attack
 
 Murder can never by paid off by a fine.
 
-#Crime tracking propagation
+#Crime propagation
 
 If a crime is witnessed, the crime is recorded with the Faction of the owner. All members of the Faction will instantly become aware of the crime and all its details (what was stolen or who was murdered). Player’s reputation with the faction will be instantly lowered by the penalty for the given crime which might result in the Faction turning hostile.
 
