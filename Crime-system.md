@@ -52,3 +52,15 @@ Propagation pseudocode for agents:
     }
 
 Some faction members can be designated as law enforcers (guards, sheriffs, judges, etc.). These members, if they spot a character who has committed a known crime, will automatically initiate a dialogue that would follow the same flow as a the dialogue initiated by a direct witness (i.e. pay a fine or resist). Paying the fine will remove the crime from the list of tracked crimes for all factions. The fine amount will be multiplied by the number of factions that are aware of the crime.
+
+#Crime-related dialogues
+
+As mentioned above, non-player characters can react to crimes performed around them in various ways - they can initiate a dialogue asking for a fine either as a witness, or as a law enforcer. Defaults for these dialogues need to be configured in the module configuration and defined. Individual characters can also override these default dialogues and define their own.
+
+In all cases, the dialogues must always end with the player being presented with the option of paying or not, where the paying option has to be marked as the "yes" option. In all of the dialogue texts, it is possible to access a special `<fine>` property to display the current fine amount.
+
+Examples: 
+
+https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/dialogues/LawEnfoncerDialogue.xml
+
+https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/dialogues/FineDialogue.xml
