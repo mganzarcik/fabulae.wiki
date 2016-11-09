@@ -20,7 +20,7 @@ If the crime cannot by paid off by a fine, if the character does not have enough
 The fines and faction disposition penalties should be configurable.
 
 #Stealing and Theft
-Every item in the world can have an owner defined. Owner can either be an NPC or a Faction. If it is a Faction, all members of the Faction are considered Owners. 
+Every item in the world can have an owner defined. Owner can either be an NPC, a Faction, or both.
 
 Owned items can be freely picked up with no crime penalty as long as the owner does not witness it. If the stealing PC is currently sneaking, she has to make a stealth check if picking it up in the radius of the owner. If the PC isn’t sneaking, the crime is witnessed automatically if it is in the radius of the owner.
 
