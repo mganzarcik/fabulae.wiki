@@ -279,3 +279,13 @@ Once the specific enemy group has been determined, the player can make a scoutin
 For how combat behaves on overland maps (including enemy placement), see the Combat on the overland map section.
 
 For local maps, enemy placement can be tricky depending on where the player chose to sleep. The algorithm will try to place the enemy characters as close to the group as possible, since they were caught unaware. It will search for empty tiles next to player group members and place the enemies there. If no empty tiles can be found, the enemy currently being placed will just be silently skipped. If no enemy could be placed due to missing free tiles, no combat occurs at all and sleep will continue uninterrupted.
+
+#Examples
+##Races
+https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/races/Human.xml
+
+##Survival modifiers
+https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/survival.xml
+
+##Enemy groups
+https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/characters/groups/OakenhomeAmbush.xml
