@@ -1,5 +1,7 @@
 All player characters need to eat, drink and sleep in order to function and survive.
 
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/survival.png" width="594px">
+
 #Hunger
 
 The player character group can carry a limited number of rations based on the characters in the group. Rations can be obtained either via shopping / looting, or by hunting on the overland map.
