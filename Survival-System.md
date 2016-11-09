@@ -111,6 +111,8 @@ Water can be obtained either by looting / shopping, or by scouting for water on 
 
 Thirst otherwise works in the same way as hunger, but it's effects can be defined separately.
 
+
+Example effects:
 <table>
 <tr>
 <th>Times without drinking</th>
@@ -197,6 +199,8 @@ On overland maps, characters need to break camp in order to sleep. Breaking a c
 
 Sleep deprivation otherwise works similarly to hunger and thirst. Every N hours (depending on the character race) the character has not slept after getting tired adds more negative modifiers to the character.
 
+
+Example effects:
 <table>
 <tr>
 	<th>Hours not sleeping when tired</th>
@@ -255,7 +259,7 @@ Sleep deprivation otherwise works similarly to hunger and thirst. Every N hours 
 	<td>--5 to max SP, -5 to max MP</td>
 </tr>
 <tr>
-	<td>Every two hours thereafter</td>
+	<td>Every N hours thereafter</td>
 	<td>-5% to CtDP, -5% to Cth, -5 to max SP, -5 to max MP</td>
 </tr>
 </table>
