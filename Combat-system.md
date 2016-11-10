@@ -74,7 +74,7 @@ Every action in combat consumes action points. Once the character runs out of ac
 	<td>5 (might be lower with higher skill)</td>
 </tr>
 <tr>
-	<td>[Use item](https://github.com/mganzarcik/fabulae/wiki/Items#usableitems) in the inventory or quick use slot</td>
+	<td><a href="https://github.com/mganzarcik/fabulae/wiki/Items#usableitems">Use item</a> in the inventory or quick use slot</td>
 	<td>4</td>
 </tr>
 <tr>
@@ -82,7 +82,9 @@ Every action in combat consumes action points. Once the character runs out of ac
 	<td>4</td>
 </tr>
 <tr>
-	<td>Use [skill](https://github.com/mganzarcik/fabulae/wiki/Skills) (lockpick, disarm trap)</td>
+	<td>
+Use <a href="https://github.com/mganzarcik/fabulae/wiki/Skills">skill</a> (lockpick, disarm trap)
+</td>
 	<td>4</td>
 </tr>
 <tr>
@@ -95,7 +97,7 @@ Every action in combat consumes action points. Once the character runs out of ac
 </tr>
 <tr>
 	<td>Use a perk</td>
-	<td>Depends on the [perk](https://github.com/mganzarcik/fabulae/wiki/Perks)</td>
+	<td>Depends on the <a href="https://github.com/mganzarcik/fabulae/wiki/Perks">perk</a></td>
 </tr>
 </table>
 
