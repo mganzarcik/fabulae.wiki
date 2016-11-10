@@ -7,6 +7,8 @@ Enemy combatants use different AI scripts based on their class and race. The AI 
 
 #Combat on local maps
 
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat1.png" width="750">
+
 ##Combat start
 
 Combat starts whenever a hostile NPC gets spotted by any player character. At combat start, all members of the enemy character’s group are alerted to the location of the player character that spotted him. All enemies who are not members of the group, but are within 8 tiles of the enemy, are also alerted. Once this happens, combat “officially” starts, with the player always moving first.
@@ -37,6 +39,8 @@ If an enemy group is spotted by the player, combat does not start immediately. I
 Overland maps can also trigger random encounters based on their hostility and how dangerous they are. The check is performed each time the player character group changes a tile. See the [Random encounters section](https://github.com/mganzarcik/fabulae/wiki/Survival-System#random-enemy-encounters) for more details.
 
 ##Combat maps
+
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat2.png" width="750">
 
 Each Game Location can have a list of combat maps defined. One of these is then randomly selected each time combat should occur in the game location and the game location either is, or belongs to an overland map.
 
