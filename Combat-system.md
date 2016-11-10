@@ -7,7 +7,7 @@ Enemy combatants use different AI scripts based on their class and race. The AI 
 
 #Combat on local maps
 
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat1.png" width="750">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat1.png" width="750px">
 
 ##Combat start
 
@@ -40,7 +40,7 @@ Overland maps can also trigger random encounters based on their hostility and ho
 
 ##Combat maps
 
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat2.png" width="750">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat2.png" width="750px">
 
 Each Game Location can have a list of combat maps defined. One of these is then randomly selected each time combat should occur in the game location and the game location either is, or belongs to an overland map.
 
