@@ -6,7 +6,10 @@ Projectiles go through three separate phases during their life:
 * Projectile – the projectile is moving towards the target. Animation and projectile particle effects are rendered, during sounds are played.
 * Explosion – the projectile has hit the target and stops moving. Animation and explosion particle effects are rendered, onHit sounds are played.
 
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/posionDart.gif" width="300px">
+<details open="true">
+  <summary>`[toggle gif]`</summary>
+  <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/posionDart.gif" width="300px">
+</details>
 
 Fabulae currently does not consider projectiles to be part of the game state and these are therefore not saved. As a result, Fabulae will not allow the game to be saved if there are any active projectiles. 
 
@@ -39,6 +42,12 @@ Fabulae can currently scale Explosion emitters using two different methods:
 
 The practical difference between the two is that particle based scaling will increase the size of particles, but not their number, while emission based scaling will increase their number, but not their size.
 
+<details open="true">
+  <summary>`[toggle gif]`</summary>
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/fireball.gif" width="320px">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/sleep.gif" width="337px">
+</details>
+
 #Sounds
 
 Projectiles can define sounds of three types: onStart, during and onHit sounds. These play at the start of the creation phase, during the projectile phase and at the start of the explosion phase. All types can have delays specified in seconds if they should start at a lower time. Sounds can also be looped (this will probably be the case for most “during” sounds) by setting the loop attribute to true (default is false for all sound types).
@@ -59,7 +68,12 @@ Each projectile can have one light associated. The light will be rendered during
 
 #Fixed projectiles
 
-Fixed projectiles are a special kind of projectile that do not travel. They usually represent unmoving effects that originate from the originating location and reach the target location as a continuous stream. A good example would be a cone attack like “Flaming hands” that originates from the player characters in a cone – shaped area. 
+Fixed projectiles are a special kind of projectile that do not travel. They usually represent unmoving effects that originate from the originating location and reach the target location as a continuous stream. A good example would be a cone attack like “Frozen hands” that originates from the player characters in a cone – shaped area. 
+
+<details open="true">
+  <summary>`[toggle gif]`</summary>
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/chillwind.gif" width="170px">
+</details>
 
 Fixed projectiles will always have negative speed (even if a different value is defined in the xml) and go from Creation straight to Explosion. Unlike normal projectiles, fixed projectiles will also rotate the Explosion emitters towards to the target position, which makes it possible to define a cone-shaped explosion particle effect that will always be correctly rotated.
 
