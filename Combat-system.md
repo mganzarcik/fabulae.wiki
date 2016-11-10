@@ -34,7 +34,7 @@ Combat is not directly possible on an overland map. Characters move on the overl
 
 If an enemy group is spotted by the player, combat does not start immediately. Instead, the enemy group, depending on its AI logic, might start moving towards the player group. Once they occupy the same tile, the map switches to a combat map.
 
-Overland maps can also trigger random encounters based on their hostility and how dangerous they are. The check is performed each time the player character group changes a tile. See the Random encounters section for more details.
+Overland maps can also trigger random encounters based on their hostility and how dangerous they are. The check is performed each time the player character group changes a tile. See the [Random encounters section](https://github.com/mganzarcik/fabulae/wiki/Survival-System#random-enemy-encounters) for more details.
 
 ##Combat maps
 
@@ -44,7 +44,7 @@ The placement of the characters on combat maps is semi-random. Each combat map m
 
 Is is not possible to save the game on combat maps.
 
-Combat maps should also have an escape zone defined. See Running away for more details.
+Combat maps should also have an escape zone defined. See [Running away](#running-away) for more details.
 
 #Combat phases
 
@@ -74,7 +74,7 @@ Every action in combat consumes action points. Once the character runs out of ac
 	<td>5 (might be lower with higher skill)</td>
 </tr>
 <tr>
-	<td>Use item in the inventory or quick use slot</td>
+	<td>[Use item](https://github.com/mganzarcik/fabulae/wiki/Items#usableitems) in the inventory or quick use slot</td>
 	<td>4</td>
 </tr>
 <tr>
@@ -82,12 +82,8 @@ Every action in combat consumes action points. Once the character runs out of ac
 	<td>4</td>
 </tr>
 <tr>
-	<td>Use skill (lockpick, disarm trap)</td>
+	<td>Use [skill](https://github.com/mganzarcik/fabulae/wiki/Skills) (lockpick, disarm trap)</td>
 	<td>4</td>
-</tr>
-<tr>
-	<td>Transfer item to character in range</td>
-	<td>3</td>
 </tr>
 <tr>
 	<td>Open inventory</td>
@@ -95,11 +91,11 @@ Every action in combat consumes action points. Once the character runs out of ac
 </tr>
 <tr>
 	<td>Cast a spell</td>
-	<td>See the spells section</td>
+	<td>Depends on the spell</td>
 </tr>
 <tr>
 	<td>Use a perk</td>
-	<td>See the perks section</td>
+	<td>Depends on the [perk](https://github.com/mganzarcik/fabulae/wiki/Perks)</td>
 </tr>
 </table>
 
