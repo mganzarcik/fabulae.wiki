@@ -78,6 +78,9 @@ Fixed projectiles are a special kind of projectile that do not travel. They usua
 Fixed projectiles will always have negative speed (even if a different value is defined in the xml) and go from Creation straight to Explosion. Unlike normal projectiles, fixed projectiles will also rotate the Explosion emitters towards to the target position, which makes it possible to define a cone-shaped explosion particle effect that will always be correctly rotated.
 
 Projectile examples:
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/projectiles/Arrow.xml
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/projectiles/Chillwind.xml
+
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/projectiles/Fireball.xml
