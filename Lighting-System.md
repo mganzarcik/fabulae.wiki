@@ -6,6 +6,18 @@ For example, if the current ambient light is 0.4, the maximum light intensity is
 
 `(currentAmbientLight / maxLightIntensity) * lightIntensity`
 
+
+<details open="true">
+   <summary>`[toggle gif]`</summary>
+   <p>
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorNight.gif" width="300px">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDawn.gif" width="300px">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDay.gif" width="300px">
+
+Night | Dawn | Day
+</p></details>
+
+
 #Static lights
 
 Static lights belong to the majority of lights in the game. These lights are limited in their movement to a single, very small area, or are completely stationary. An example would be the light of a fireplace, which moves around an area few pixels wide to simulate the movement of the flames, the light from a lamppost that is swinging slightly in the wind, or a completely static light coming out of a window.
