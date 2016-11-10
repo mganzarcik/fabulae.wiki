@@ -6,7 +6,7 @@ Projectiles go through three separate phases during their life:
 * Projectile – the projectile is moving towards the target. Animation and projectile particle effects are rendered, during sounds are played.
 * Explosion – the projectile has hit the target and stops moving. Animation and explosion particle effects are rendered, onHit sounds are played.
 
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/posionDart.gif" width="433px">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/posionDart.gif" width="300px">
 
 Fabulae currently does not consider projectiles to be part of the game state and these are therefore not saved. As a result, Fabulae will not allow the game to be saved if there are any active projectiles. 
 
