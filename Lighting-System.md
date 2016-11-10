@@ -10,11 +10,14 @@ For example, if the current ambient light is 0.4, the maximum light intensity is
 <details open="true">
    <summary>`[toggle gif]`</summary>
    <p>
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorNight.gif" width="300px">
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDawn.gif" width="300px">
-<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDay.gif" width="300px">
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorNight.gif" width="300px">  
+Night
 
-Night | Dawn | Day
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDawn.gif" width="300px">  
+Dawn
+
+<img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/lightingInteriorDay.gif" width="300px">  
+Day
 </p></details>
 
 
