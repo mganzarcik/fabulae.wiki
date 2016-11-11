@@ -145,7 +145,7 @@ If ACtH becomes greater than 99%, it is set to 99%. If it is lower than 1%, it i
 
 Example:
 
-> Axe skill 3, Axe +1 attacks Dagger skill 2, Dodge skill 1  
+> **Axe skill 3, Axe +1 attacks Dagger skill 2, Dodge skill 1**  
 > CtH=  (3 + 1 + 10) * 5= 70%  
 > CtDP = (2 + 1) * 5 = 15%  
 > ACtH = 70 – 15 = 55%  
@@ -158,7 +158,7 @@ If Damage < 1, then it is 1.
 
 Example:
 
-> 2D4 Sword + 3 with Sword Skill 4 attacks an enemy with Armor Rating 48%  
+> **2D4 Sword + 3 with Sword Skill 4 attacks an enemy with Armor Rating 48%**  
 > 2D4 returns 6  
 > Damage = ((6 + 3 + 4) / 100) * (100-48) = (13 /100) * 52 = 6,76
 
