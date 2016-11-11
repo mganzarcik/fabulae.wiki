@@ -1,27 +1,24 @@
 Welcome to the Fabulae wiki!
 
 #Table of contents
-* Systems
-** Character progression system
-** Combat system
-** 
-** 
-** 
-    Audio system
-    
-    
-    Crime system
-    Dialogue system
-    Effects
-    Factions
-    Items
-    Lighting System
-    Perks
-    Projectiles
-    Quest system
-    Skills
-    Stealth System
-    Survival System
-    Weather System
+###Gameplay 
+* [[Character progression system]]
+    * [[Skills]]
+    * [[Perks]]
+* [[Combat system]]
+* [[Crime system]]
+* [[Stealth System]]
+* [[Dialogue system]]
+* [[Quest system]]
+* [[Survival System]]
 
+###Presentation systems
+* [[Audio system]]
+* [[Lighting System]]
+* [[Weather System]]
 
+###Details    
+* [[Effects]]
+* [[Factions]]
+* [[Items]]
+* [[Projectiles]]
