@@ -1,6 +1,6 @@
 The engine uses three different lighting systems to create the illusion of dynamic lighting without the need to use anything more complex than the default box2dlights implementation.
 
-All the lights in these systems are managed by the Sun. Sun is an object that modifies the ambient light in the game based on the time of day. It also modifies the lights intensity of the lights it manages to make sure no light, when combined with the ambient light, can exceed the maximum light intensity allowed.
+All the lights in these systems are managed by the Sun. Sun is an object that modifies the ambient light in the game based on the time of day. It also modifies the light intensity of the lights it manages to make sure no light, when combined with the ambient light, can exceed the maximum light intensity allowed.
 
 For example, if the current ambient light is 0.4, the maximum light intensity is 0.6 and a specific light has an intensity of 0.3, the sun will lower 0.3 to 0.2 according to this formula:
 
