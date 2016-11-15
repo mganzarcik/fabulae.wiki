@@ -1,7 +1,12 @@
-
 Weather depends on date and location – a cold location in summer will probably have lower temperatures than a warm location in summer.
 
 Weather is computed but is not rendered while indoors.
+
+<details open="true">
+  <summary>`[toggle gif]`</summary>
+  <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/rain_day.gif" width="500px">  
+  Rain
+</details>
 
 # Weather Profiles
 
@@ -23,6 +28,12 @@ Example Weather Profile Modifier:
 * https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/weather/Cold.xml
 * https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/weather/Arid.xml
 Arid.xml
+
+<details open="true">
+  <summary>`[toggle gif]`</summary>
+  <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/snow_day.gif" width="500px">  
+  Snow
+</details>
 
 #Weather Management
 
