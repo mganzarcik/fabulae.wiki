@@ -2,7 +2,7 @@ All player characters need to eat, drink and sleep in order to function and surv
 
 <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/survival.png" width="594px">
 
-#Hunger
+# Hunger
 
 The player character group can carry a limited number of rations based on the characters in the group. Rations can be obtained either via shopping / looting, or by hunting on the overland map.
 
@@ -105,7 +105,7 @@ The negative effects of hunger will start disappearing the moment the character 
 
 Note that eating is automatic and cannot be performed manually by the player. That means that even if the player rushes to buy rations right after experiencing the effects of hunger, those will still persist until enough time has passed for the character to eat again.
 
-#Thirst
+# Thirst
 
 Similarly to how hunger is handled, the group also carries a limited amount of water. Each time a character needs to drink, a number of units (depends on character Race) is drunk from this pool.
 
@@ -192,7 +192,7 @@ Example effects:
 
 Recovering from dehydration works in the same way as recovering from hunger.
 
-#Sleep
+# Sleep
 Every adventurer needs to sleep after a certain period of time has passed from the last time she slept, based on her race. Sleep always takes 8 hours and the whole group always sleeps together, which effectively means that the character with the shortest sleep period will probably define sleeping patterns of the whole group.
 
 In order to sleep, the party needs to either be in a location designated as safe to sleep (where they will always sleep without interruptions), or in a location designated as hostile, but with no enemies in sight (here, they run a risk of being ambushed by a random encounter which depends on the Scouting skill of the character with most skill points in it).
@@ -268,7 +268,7 @@ Example effects:
 
 Sleeping when tired removes all the negative modifiers from the character immediately.
 
-#Random enemy encounters
+# Random enemy encounters
 
 Random encounters can only happen in game locations that are owned by Factions currently hostile (-100 disposition) to the player. Each game location can have a dangerousness modifier defined, which modifies how likely are random encounters to occur. 
 
@@ -286,12 +286,12 @@ For how combat behaves on overland maps (including enemy placement), see the Com
 
 For local maps, enemy placement can be tricky depending on where the player chose to sleep. The algorithm will try to place the enemy characters as close to the group as possible, since they were caught unaware. It will search for empty tiles next to player group members and place the enemies there. If no empty tiles can be found, the enemy currently being placed will just be silently skipped. If no enemy could be placed due to missing free tiles, no combat occurs at all and sleep will continue uninterrupted.
 
-#Examples
-##Races
+# Examples
+## Races
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/races/Human.xml
 
-##Survival modifiers
+## Survival modifiers
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/survival.xml
 
-##Enemy groups
+## Enemy groups
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/characters/groups/OakenhomeAmbush.xml
