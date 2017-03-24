@@ -13,7 +13,7 @@ Projectiles go through three separate phases during their life:
 
 Fabulae currently does not consider projectiles to be part of the game state and these are therefore not saved. As a result, Fabulae will not allow the game to be saved if there are any active projectiles. 
 
-#Animation
+# Animation
 
 Each projectile can have an associated animation defined by an animation file (frame sheet) and animation info file (which describes the frame sheet).
 
@@ -23,7 +23,7 @@ Animations are also not scaled in any way.
 
 They are therefore only suitable for simple projectiles like arrows, bullets and so on. If a more complex projectile is required, particle effects should be used instead of (or in conjunction with) an animation.
 
-#Particle Effect
+# Particle Effect
 
 The particle effect (PE) associated with a projectile should follow some basic conventions.  In order for it to be rotated properly, it should be defined as if it was flying directly to the left in the LibGDX particle editor. 
 
@@ -33,7 +33,7 @@ For the Projectile phase, one or more emitters prefixed with “Projectile” ca
 
 Once the projectile hits the target, the last phase, Explosion, starts. Again, the PE can have one or more emitters defined for this phase, prefixed with “Explosion”. These will automatically have their delays set to the total duration of the Creation and Projectile phases and in addition, will be automatically scaled using the chosen scaling method to match the target area. Explosion emitters should be defined as if they were affecting approximately a 1 tile area.
 
-##Scaling methods
+## Scaling methods
 
 Fabulae can currently scale Explosion emitters using two different methods:
 
@@ -48,25 +48,25 @@ The practical difference between the two is that particle based scaling will inc
 <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/sleep.gif" width="337px">
 </details>
 
-#Sounds
+# Sounds
 
 Projectiles can define sounds of three types: onStart, during and onHit sounds. These play at the start of the creation phase, during the projectile phase and at the start of the explosion phase. All types can have delays specified in seconds if they should start at a lower time. Sounds can also be looped (this will probably be the case for most “during” sounds) by setting the loop attribute to true (default is false for all sound types).
 
 Multiple sounds for the same type can be defined. Fabulae will pick a random sound from the list for each projectile created.
 
-#Offsets
+# Offsets
 
 Projectiles can have start and end offsets defined. These are defined in the camera coordinate system (they are therefore independent of the projection used) using tiles as units and modify the originating and target location of the projectile accordingly. 
 
-#Speed
+# Speed
 
 Speed is defined in tiles per second. If negative, the projectile will travel to the destination instantly, traversing from Creation straight to Explosion.
 
-#Light
+# Light
 
 Each projectile can have one light associated. The light will be rendered during the whole lifetime of the projectile, from Creation to Explosion, following the position of the projectile. During the Explosion phase, the light will be automatically scaled to match the size of the explosion.
 
-#Fixed projectiles
+# Fixed projectiles
 
 Fixed projectiles are a special kind of projectile that do not travel. They usually represent unmoving effects that originate from the originating location and reach the target location as a continuous stream. A good example would be a cone attack like “Frozen hands” that originates from the player characters in a cone – shaped area. 
 
