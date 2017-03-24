@@ -1,4 +1,4 @@
-#UsableItems
+# UsableItems
 
 UsableItems are items that are not equipped, but can instead be used by the PC to achieve some effect. Each usable has a number of uses defined before the item gets destroyed – the number is considered infinite if it is negative.
 
@@ -14,7 +14,7 @@ https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/items/Apple.
 
 https://github.com/mganzarcik/fabulae-showcase/blob/master/showcase/items/RodOfStopMotion.xml
 
-#Item groups
+# Item groups
 
 Item groups are used in random tables to tell the table from which pool to pick the item.
 
@@ -32,7 +32,7 @@ For example, basic item groups might include:
 
 Item groups are technically just named lists of InventoryItem ids. They are all loaded during game startup. They can be defined both in their own files, or on the items themselves. In both cases, the engine will gather all the item group data during the module load.
 
-#Random tables
+# Random tables
 
 Random tables can be assigned to inventories to describe what kind of content the inventory might include. Inventories use these tables to calculate what exactly is inside the first time the area containing the inventory is loaded. After that, the inventory is persisted and never gets recalculated again.
 
