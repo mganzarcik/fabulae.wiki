@@ -8,7 +8,7 @@ Each faction carries the following information with itself:
 
 Locations and items can be defined as faction-owned, which has an impact on [crime propagation](https://github.com/mganzarcik/fabulae/wiki/Crime-system#crime-propagation) and safety of the area.
 
-#Faction disposition
+# Faction disposition
 
 100 – the player is loved by the faction members. All persuasion checks are passed automatically; items are sold at the base price of 100% and purchased at 50%. 
 
