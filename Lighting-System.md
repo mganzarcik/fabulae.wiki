@@ -21,7 +21,7 @@ Day
 </p></details>
 
 
-#Static lights
+# Static lights
 
 Static lights belong to the majority of lights in the game. These lights are limited in their movement to a single, very small area, or are completely stationary. An example would be the light of a fireplace, which moves around an area few pixels wide to simulate the movement of the flames, the light from a lamppost that is swinging slightly in the wind, or a completely static light coming out of a window.
 
@@ -31,11 +31,11 @@ These lights cast shadows. The shadow casting geometry is defined in the map fil
 
 Here, the light source is the blue dot. The red lines represent wall geometry as seen by the player, while the green lines represent the actual shadow casting geometry baked into the map itself. Obviously, if the light source moved to a different location (i.e. above the wall), the shadows cast would not make sense. Therefore the light needs to remain static, or only move very small distances to create the illusion of correctly cast shadows.
 
-#Dynamic lights
+# Dynamic lights
 
 These are, in short, moving lights. There will only be a minimum of these in the game, usually tied to the PC characters (for example when carrying torches). These lights do not cast shadows.
 
-#View cone lights
+# View cone lights
 
 These lights become activated when the [Stealth mode](https://github.com/mganzarcik/fabulae/wiki/Stealth-System) is turned on. These lights do not represent actual light conceptually; instead they show the player what is visible to individual NPCs.
 
