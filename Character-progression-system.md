@@ -4,9 +4,9 @@ Each level gained, the main stats (HP, MP, SP) of the character increase randoml
 
 Every 2 levels (configurable), the character can also choose from a pool of [perks](https://github.com/mganzarcik/fabulae/wiki/Perks), based on the perk requirements. 
 
-#Experience gain
+# Experience gain
 
-##Experience gain in combat
+## Experience gain in combat
 
 Every character in the game has a base experience value assigned. This is the amount of experience a player character group would receive for defeating this character if they had equal levels. During combat, every time an enemy is killed his level is compared to the average level of the player character group and then the actual experience gained is calculated:
 
@@ -23,11 +23,11 @@ Examples:
 
 This actualExperience is then added to the pool of experience gained. It is not immediately awarded to the player. Once combat ends, all experience in the pool is divided by the number of alive characters in the party (rounded down) and the result assigned to each surviving member after being multiplied by that member’s experience gain multiplier.
 
-##Experience gained via quest completion
+## Experience gained via quest completion
 
 Each quest has a constant amount of experience assigned. This is not relative to the party’s level. Once the quest is completed, the amount is divided by the number of live characters in the party (rounded down) and the result awarded to each live member after being multiplied by that member’s experience gain multiplier.
 
-##Experience gained via skill use
+## Experience gained via skill use
 
 Following [skills](https://github.com/mganzarcik/fabulae/wiki/Skills) earn experience. Only the user of the skill gains the experience points. The numbers below must always be multiplied by the user’s experience gain multiplier before being awarded.
 
@@ -39,7 +39,7 @@ Following [skills](https://github.com/mganzarcik/fabulae/wiki/Skills) earn exper
 * [Persuasion](https://github.com/mganzarcik/fabulae/wiki/Skills#persuasion) (success only): chance to succeed / 5
 * [Climbing](https://github.com/mganzarcik/fabulae/wiki/Skills#climbing) and [swimming](https://github.com/mganzarcik/fabulae/wiki/Skills#swimming) (success only): chance to succeed / 10
 
-##Experience table
+## Experience table
 
 Experience table is defined globally and it is the same for all races and characters. Characters can still progress at a different pace according to their race, but the table is the same.
 
