@@ -19,7 +19,7 @@ If the crime cannot by paid off by a fine, if the character does not have enough
 
 The fines and faction disposition penalties should be configurable.
 
-#Stealing and Theft
+# Stealing and Theft
 Every item in the world can have an owner defined. Owner can either be an NPC, a Faction, or both.
 
 Owned items can be freely picked up with no crime penalty as long as the owner does not witness it. If the stealing PC is currently sneaking, she has to make a stealth check if picking it up in the radius of the owner. If the PC isn’t sneaking, the crime is witnessed automatically if it is in the radius of the owner.
@@ -29,14 +29,14 @@ Whenever a PC tries to sell any item, the owner of the item is checked against t
 
 Sold stolen items that do not have a "fixed" owner lose the owner information (become “laundered”) and can be subsequently repurchased. Fixed items never lose Owner information. This is something that can be configured per item.
 
-#Assault / Murder
+# Assault / Murder
 
 Every attack on a character from a non hostile faction is considered an assault. If the assaulted character dies as a result of the assault or later during the combat started by the assault, a separate murder crime will also be registered.
 For the purposes of crime, only spells that deal damage are considered as attacks – putting a non - hostile NPC to sleep will not be considered as a crime. This can be used by the player for his advantage – for example by putting a shopkeeper to sleep and then stealing his merchandise.
 
 Murder can never by paid off by a fine.
 
-#Crime propagation
+# Crime propagation
 
 If a crime is witnessed, the crime is recorded with the Faction of the owner. All members of the Faction will instantly become aware of the crime and all its details (what was stolen or who was murdered). Player’s reputation with the faction will be instantly lowered by the penalty for the given crime which might result in the Faction turning hostile.
 
@@ -53,7 +53,7 @@ Propagation pseudocode for agents:
 
 Some faction members can be designated as law enforcers (guards, sheriffs, judges, etc.). These members, if they spot a character who has committed a known crime, will automatically initiate a dialogue that would follow the same flow as a the dialogue initiated by a direct witness (i.e. pay a fine or resist). Paying the fine will remove the crime from the list of tracked crimes for all factions. The fine amount will be multiplied by the number of factions that are aware of the crime.
 
-#Crime-related dialogues
+# Crime-related dialogues
 
 As mentioned above, non-player characters can react to crimes performed around them in various ways - they can initiate a dialogue asking for a fine either as a witness, or as a law enforcer. Defaults for these dialogues need to be configured in the module configuration and defined. Individual characters can also override these default dialogues and define their own.
 
