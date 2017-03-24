@@ -5,15 +5,15 @@ During combat, grid is visible.
 During combat, only one character can occupy a given tile, which is in contrast with what can happen outside of combat. If the combat is initiated and some participants occupy the same grid, they move to neighboring grids before combat starts.
 Enemy combatants use different AI scripts based on their class and race. The AI scripts can range from very simple (attack closest enemy until dead, move to next enemy) to quite complex (attack spellcasters first, then already hurt characters, run away if below 20% HP, cast healing on hurt allies).
 
-#Combat on local maps
+# Combat on local maps
 
 <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat1.png" width="750px">
 
-##Combat start
+## Combat start
 
 Combat starts whenever a hostile NPC gets spotted by any player character. At combat start, all members of the enemy character’s group are alerted to the location of the player character that spotted him. All enemies who are not members of the group, but are within 8 tiles of the enemy, are also alerted. Once this happens, combat “officially” starts, with the player always moving first.
 
-##Combat end
+## Combat end
 
 The end combat button becomes available to the player if no hostile characters can be seen by any of the PCs.  The player can either use the button and end the combat immediately, or he can remain in the turn based mode. If no hostiles appear during the next 3 turns, combat ends automatically.
 
@@ -30,7 +30,7 @@ if (target != null) {
 return new MoveTo(character.getLastKnownEnemyPosition());
 ```
 
-#Combat on the overland map
+# Combat on the overland map
 
 Combat is not directly possible on an overland map. Characters move on the overland map as groups and not as individuals (there still might be groups of 1 though) and only engage in combat if both are hostile and on the same tile.
 
@@ -38,7 +38,7 @@ If an enemy group is spotted by the player, combat does not start immediately. I
 
 Overland maps can also trigger random encounters based on their hostility and how dangerous they are. The check is performed each time the player character group changes a tile. See the [Random encounters section](https://github.com/mganzarcik/fabulae/wiki/Survival-System#random-enemy-encounters) for more details.
 
-##Combat maps
+## Combat maps
 
 <img src="https://github.com/mganzarcik/fabulae-documentation/blob/master/combat2.png" width="750px">
 
@@ -50,7 +50,7 @@ Is is not possible to save the game on combat maps.
 
 Combat maps should also have an escape zone defined. See [Running away](#running-away) for more details.
 
-#Combat phases
+# Combat phases
 
 A combat turn consists of two phases
 
@@ -60,7 +60,7 @@ A combat turn consists of two phases
 
 At the end of each turn, the action points of all game characters are restored to their maximum and effects with duration (such as spells that last several turns) have their remaining turns reduced by one.
 
-#Action points
+# Action points
 
 Every action in combat consumes action points. Once the character runs out of action points, he cannot move that turn anymore. Characters can take actions in any sequence as long as they have enough APs.
 
@@ -109,7 +109,7 @@ APs are replenished on the start of every turn. Any APs that were not used the p
 
 During combat, no armor may be equipped or unequipped. However, weapons may be swapped / equipped and quick item slots may be populated.
 
-#Attacking
+# Attacking
 
 Each character has two modes of attack – they can attack in a melee, or they can use a ranged weapon. In order to attack using melee, they must be adjacent to the tile of the enemy, either diagonally or directly. When using ranged attacks, the target must be in the line of sight of the attacker. Ranged attacks cannot be used against targets that are adjacent to the attacker. Ranged attacks do not use ammo.
 
@@ -119,7 +119,7 @@ When a character attacks, his Chance to Hit is calculated and modified by the ta
 
 If the attack connects, damage dealt is calculated from the attacker’s skill and weapon and then modified by target’s Armor Rating. Damage dealt is never less than 1. The resulting damage is then subtracted from target’s HP and in case it has reached zero, the target is immediately killed and removed from combat.
 
-##Chance to Hit
+## Chance to Hit
 
 If attacking with a weapon:
 
@@ -150,7 +150,7 @@ Example:
 > CtDP = (2 + 1) * 5 = 15%  
 > ACtH = 70 – 15 = 55%  
 
-##Damage
+## Damage
 
 Damage is calculated as: ((Weapon Damage  + Weapon Bonus + Weapon Skill) / 100) * (100-Enemy Armor Rating)
 
@@ -162,9 +162,9 @@ Example:
 > 2D4 returns 6  
 > Damage = ((6 + 3 + 4) / 100) * (100-48) = (13 /100) * 52 = 6,76
 
-##Running away
+## Running away
 
-###On local maps
+### On local maps
 
 In order to run away, none of the PCs that are alive must be visible to enemy (this also means no enemy units will be visible to the player). Once that happens, the End Combat button will become available. Clicking it will end the combat mode.
 
@@ -189,7 +189,7 @@ if (s_shouldReturnAfterCombat || (getLastKnownEnemyPosition() != null && s_shoul
 } 
 ```
 
-###On combat maps
+### On combat maps
 
 The player must place all of his surviving characters into an escape zone in order to run away. The escape zone can be placed anywhere on the map (location fixed, defined by the designer). 
 
