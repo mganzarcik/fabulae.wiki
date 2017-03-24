@@ -2,9 +2,9 @@ A skill is considered learned if it has at least one level. Different races know
 
 When performing a skill check, the there is always a at least a 1% chance to fail, regardless of the skill level.
 
-#Skill ranks
+# Skill ranks
 
-##Armor:
+## Armor:
 Armor skill penalties are defined fully in the module configuration. The worn armor class (light, medium, hard) is calculated from the the weight of all currently worn armor, when compared to the maximum encumbrance allowed for the character (defined by her race). The ratios for the armor classes are in turn again defined in the module configuration.
 
 ```xml
@@ -102,7 +102,7 @@ Armor skill penalties are defined fully in the module configuration. The worn ar
 	</armor>
 ```
 
-##Weapon skills (Sword, Dagger, Axe, Staff, Bow, Thrown)
+## Weapon skills (Sword, Dagger, Axe, Staff, Bow, Thrown)
 
 Every level increases Chance to Dodge or Parry by `5%`, Chance to Hit by `5%` and weapon damage by `1` for the given weapon type.
 
@@ -124,7 +124,7 @@ Damage dealt by unarmed attacks is a random number between `1 + unarmedRank / 2`
 4. 
 5. Cost to attack `-1`
 
-##Dual Wielding
+## Dual Wielding
 Every level of dual wielding decreases the penalties for wielding two weapons. Weapons wielded in both hands by characters not proficient in this skill both suffer a `-4` penalty to their weapon skill when determining CtH.
 
 1. Can dual wield with `-2` / `-4` penalties to weapon skill when determining CtH
@@ -133,36 +133,36 @@ Every level of dual wielding decreases the penalties for wielding two weapons. W
 4. Reduces penalties to `0` / `-1`
 5. Reduces penalties to `0` / `0`
 
-##Dodge
+## Dodge
 Every level increases Chance to Dodge or Parry by `5%`.
 
-##Climbing
+## Climbing
 Chance to succeed: `(16 * SL) + terrain modifier`
 
-##Swimming
+## Swimming
 Chance to succeed: `(16 * SL) + terrain modifier`
 
-##Hunting
+## Hunting
 Chance to catch:  `(16 * SL) + terrain modifier`
 
 Amount of rations found: `random(floor(SL / 2) + SL * 2)`
 
-##Scouting
+## Scouting
 
 Chance to avoid hostile encounter: `(16 * SL) + (2 + scout level - enemy group average level) * 10` Need to have at least one level in order to use.
 
 Chance to find water: `(16 * SL) + terrain modifier`
 
-##Sneaking
+## Sneaking
 Chance to stay undetected: `(16 * SL) + terrain modifier`
 
 Sneaking speed: `base_sneak_speed + (normal_speed – base_sneak_speed) / 5) * SL`
 
-##Schools of Magic (Somatic, Acoustic, Mind, Focus)
+## Schools of Magic (Somatic, Acoustic, Mind, Focus)
 
 Magic skills do not have any hard coded effects. They can be referred to in the individual spells to define the skill requirements to learn and use the spells and also to modify how effective the spells are. For example, a fireball can deal more damage with each rank in Acoustics.
 
-##Persuasion
+## Persuasion
 Chance to succeed: `(16 * SL) + faction disposition modifier`
 
 Item sell price multiplier: `base sell multiplier + 5% * PC SL -  5%* Merchant SL`
@@ -171,12 +171,12 @@ Item buy price multiplier: `base buy multiplier - 5% PC SL + 5% * Merchant SL`
 
 The base multipliers themselves are [defined by the relationship](https://github.com/mganzarcik/fabulae/wiki/Factions#faction-disposition) of the merchant's faction to the player's faction.
 
-##Traps
+## Traps
 Can detect traps of level `SL + 1`. Can disarm traps of the `SL` level.
 
 Detecting walk speed: `base sneak speed + (normal speed – base sneak speed) / 5) * SL`
 
 If both sneaking and detecting, the slower speed is the one used.
 
-##Lock picking
+## Lock picking
 Can open locks of the corresponding level.
